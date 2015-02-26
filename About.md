@@ -1,0 +1,4 @@
+Mikecraft is a singleplayer game which has very similar game mechanics as Nintendo's _Super Mario Bros_ and other platformer games. It get's it's name from the textures in game, this can also be seen on the title screen where it features the Minecraft Logo with the K redrawn.
+
+### Features
+Mikecraft has a very select number of original textures, but includes many textures from other games such as Mojang AB's _Minecraft_. These game influences has helped to keep Mikecraft alive when there wasn't much interest in it. Mikecraft is a game completely based in java using the help of the Lightweight Java Gaming Library (LWJGL) and the Slick-Utility libraries. Currently Mikecraft has a very limited gameplay with only two stages withing world one, both of which are functional, and multiple player skins which can be changed withing the code. 
