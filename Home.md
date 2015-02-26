@@ -1,0 +1,3 @@
+Welcome to the Mikecraft wiki!
+
+Mikecraft is an ongoing project which, in the beginning stages of development, only includes a select few number of original sprites, but will have more added as time goes on. Mikecraft has recently been refreshed and in the next few months is expected to have some major changes in the game engine and the code.
